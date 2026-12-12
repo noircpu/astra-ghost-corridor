@@ -1,0 +1,1 @@
+{"version":3,"base":"std/path","sampling":{"samples":128,"seed":1974,"noise_target":0.006},"secondary":{"bounces":6,"indirect_clamp":4},"reconstruct":"auto"}
